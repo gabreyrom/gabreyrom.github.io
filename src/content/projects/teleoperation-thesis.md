@@ -7,7 +7,7 @@ repoUrl: "https://github.com/gabreyrom/TesisMecatronica"
 highlights:
   - "Best Thesis Award — XXVI Premio de Investigación ExITAM, 2021"
 featured: false
-order: 5
+order: 9
 draft: false
 ---
 

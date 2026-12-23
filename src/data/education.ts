@@ -33,7 +33,7 @@ export const education: EducationEntry[] = [
     degree: 'M.S. in Data Science',
     institution: 'Stevens Institute of Technology',
     start: 'Sep 2025',
-    end: 'Expected Dec 2026',
+    end: 'Dec 2026',
     gpa: '4.0 / 4.0',
     description:
       'Graduate study focused on machine learning, statistical methods, optimization, and the mathematical foundations of data science.',

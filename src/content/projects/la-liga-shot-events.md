@@ -5,7 +5,7 @@ category: "Statistical Analysis / Sports Analytics"
 technologies: ["Python", "pandas", "SciPy", "statsmodels", "scikit-learn", "Logistic Regression"]
 repoUrl: "https://github.com/gabreyrom/Statistical-Analysis-of-Shot-Events-in-La-Liga-2017-18"
 featured: false
-order: 4
+order: 8
 draft: false
 caseStudy: false
 ---

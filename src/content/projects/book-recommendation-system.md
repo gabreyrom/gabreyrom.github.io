@@ -5,7 +5,7 @@ category: "Software Engineering / Recommender Systems"
 technologies: ["Python", "Tkinter", "scikit-learn", "k-means clustering", "Cosine similarity", "pandas"]
 repoUrl: "https://github.com/gabreyrom/Programming-Python-Readwise"
 featured: false
-order: 3
+order: 7
 draft: false
 caseStudy: false
 ---

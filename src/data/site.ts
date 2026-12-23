@@ -1,9 +1,9 @@
 export const site = {
   name: 'Gabriel Reynoso Romero',
   heading: "Hi, I'm Gabriel Reynoso",
-  subtitle: 'Data Scientist | Customer Experimentation | Data & Analytics Engineering',
+  subtitle: 'Growth & Product Analytics | Experimentation & Data Science',
   intro:
-    'I work with data to understand customers, test ideas, and help teams make informed decisions.',
+    'I help consumer products grow by finding what drives customer behavior, testing ideas, and building the data behind better decisions. Most recently, I was Growth Analytics Senior Manager at Klar, a Mexican fintech, where I led a team of analysts and Analytics Engineers.',
   email: 'gabo.reyno@gmail.com',
   github: 'https://github.com/gabreyrom',
   linkedin: 'https://www.linkedin.com/in/gabrielreynosorom/',

@@ -28,3 +28,6 @@ pnpm-debug.log*
 
 # local design references, not part of the published site
 screenshots/
+
+# private job application materials
+Applications/

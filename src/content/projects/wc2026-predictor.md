@@ -9,7 +9,7 @@ highlights:
   - "Evaluated on 4,552 held-out matches (2022+)"
   - "100,000-run Monte Carlo tournament simulation"
 featured: true
-order: 1
+order: 3
 draft: false
 ---
 

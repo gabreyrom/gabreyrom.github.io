@@ -25,7 +25,7 @@ const { Content } = await render(project);
     {project.data.technologies.map((tech) => <li class="tag">{tech}</li>)}
   </ul>
 
-  <p>
+  <p class="project-links">
     <a class="button" href={project.data.repoUrl} target="_blank" rel="noopener">View repository</a>
     {
       project.data.demoUrl && (

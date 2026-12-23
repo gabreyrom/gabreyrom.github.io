@@ -8,8 +8,8 @@ highlights:
   - "Book overview and linked thematic notes"
   - "Semantic duplicate detection scoped to each book"
   - "Structured AI outputs with rate limiting and retries"
-featured: true
-order: 6
+featured: false
+order: 4
 draft: false
 caseStudy: true
 ---

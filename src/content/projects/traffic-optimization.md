@@ -4,8 +4,8 @@ summary: "Comparing greedy routing, marginal-cost assignment, and a Q-learning a
 category: "Reinforcement Learning / Optimization"
 technologies: ["Python", "Reinforcement learning (Q-learning)", "Graph algorithms", "NetworkX", "Jupyter"]
 repoUrl: "https://github.com/gabreyrom/traffic_optimization_applied_ml"
-featured: true
-order: 2
+featured: false
+order: 5
 draft: false
 ---
 
