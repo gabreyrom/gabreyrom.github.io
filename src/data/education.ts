@@ -55,7 +55,7 @@ export const education: EducationEntry[] = [
   {
     degree: 'B.S. in Mechatronics Engineering',
     institution: 'Instituto Tecnológico Autónomo de México (ITAM)',
-    start: '2020',
+    start: 'Jun 2019',
     gpa: '9.53 / 10',
     distinction: 'Honorary Mention · Top 0.78% of entering cohort',
     description:
@@ -74,7 +74,7 @@ export const education: EducationEntry[] = [
   {
     degree: 'B.S. in Industrial Engineering',
     institution: 'Instituto Tecnológico Autónomo de México (ITAM)',
-    start: '2020',
+    start: 'Jun 2019',
     gpa: '9.49 / 10',
     distinction: 'Special Mention · Top 0.91% of entering cohort',
     description:
